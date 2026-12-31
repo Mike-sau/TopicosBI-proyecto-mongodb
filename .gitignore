@@ -1,0 +1,12 @@
+# Entorno virtual
+myenv/
+venv/
+# Archivos temporales
+*.pyc
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+# Variables de entorno (secretos)
+.env
+# VS Code
+.vscode/
