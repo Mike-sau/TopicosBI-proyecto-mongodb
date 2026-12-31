@@ -1,0 +1,11 @@
+{
+  "editores": [
+    {"_id": 1, "nombre": "Sudamericana", "pais": "Argentina"},
+    {"_id": 2, "nombre": "Santillana", "pais": "España"}
+  ],
+  "libros": [
+    {"titulo": "Rayuela", "autor": "Julio Cortázar", "anio": 1963, "editor_id": 1},
+    {"titulo": "Ficciones", "autor": "Jorge Luis Borges", "anio": 1944, "editor_id": 1},
+    {"titulo": "Pantaleón y las visitadoras", "autor": "Mario Vargas Llosa", "anio": 1973, "editor_id": 2}
+  ]
+}
